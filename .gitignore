@@ -5,6 +5,7 @@ publish/
 *.user
 *.userosscache
 *.sln.docstates
+dist
 
 # IDE / Editor Files
 .vs/
