@@ -1,0 +1,19 @@
+# .NET / C# Build Outputs
+bin/
+obj/
+publish/
+*.user
+*.userosscache
+*.sln.docstates
+
+# IDE / Editor Files
+.vs/
+.zed/
+.vscode/
+.idea/
+
+# runtime artifacts
+*.tmp
+pst_body_*.json
+response.json
+history.json
